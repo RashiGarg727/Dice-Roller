@@ -1,0 +1,35 @@
+#container{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: 2rem;
+}
+button{
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(24, 33, 196);
+    color:white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color:rgb(64, 58, 254) ;
+}
+button:active{
+    background-color: rgb(175, 183, 255);
+}
+input{
+    font-size: 2rem;
+    width:150px;
+    text-align: center;
+    font-weight: bold;
+}
+#result{
+    margin: 25px;
+}
+#image img{
+    width: 150px;
+    height: auto;
+    margin: 5px;
+}
